@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Xiao Huan, Beckman Institute Postdoctoral Fellow at the University of Illinois Urbana-Champaign.">
+  <title>Xiao Huan</title>
+
+  <style>
+    :root {
+      --text: #222222;
+      --secondary: #666666;
+      --accent: #8c1515;
+      --border: #dddddd;
+      --background: #ffffff;
+      --image-background: #fafafa;
+      --content-width: 820px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(var(--content-width), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0 80px;
+    }
+
+    header { margin-bottom: 42px; }
+
+    h1 {
+      margin: 0 0 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.7rem;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .contact {
+      margin: 0;
+      color: var(--secondary);
+    }
+
+    h2 {
+      margin: 50px 0 25px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 500;
+    }
+
+    p { margin: 0 0 20px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus { text-decoration: underline; }
+
+    /* Publications */
+
+    .publication { margin: 0 0 30px; }
+    .publication p { margin: 0; }
+
+    .authors { line-height: 1.55; }
+    .authors strong { font-weight: 700; }
+
+    .title-year {
+      margin-top: 2px;
+      line-height: 1.55;
+    }
+
+    .paper-title { font-weight: 600; }
+
+    .publication-year { white-space: nowrap; }
+
+    .venue {
+      margin-top: 2px;
+      color: var(--secondary);
+      font-size: 0.96rem;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .highlight {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .note {
+      margin-top: 32px;
+      color: var(--secondary);
+      font-size: 0.9rem;
+    }
+
+    /* Research gallery */
+
+    .visual-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .visual-item { margin: 0; }
+
+    .visual-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      background: var(--image-background);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+
+    .visual-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .placeholder {
+      color: #aaaaaa;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .visual-item figcaption {
+      margin-top: 12px;
+      color: var(--secondary);
+      font-size: 0.92rem;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 58px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--secondary);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 750px) {
+      .visual-gallery {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: min(100% - 30px, var(--content-width));
+        padding-top: 42px;
+      }
+      h1 { font-size: 2.2rem; }
+      h2 { margin-top: 38px; }
+      body { font-size: 16px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Xiao Huan</h1>
+      <p class="contact">
+        <a href="mailto:xiaohuan@illinois.edu">xiaohuan@illinois.edu</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="bio">
+      <h2 id="bio">Bio</h2>
+
+      <p>
+        I am a Beckman Institute Postdoctoral Fellow at the University of
+        Illinois Urbana-Champaign, working with Prof. Ying Diao. I received
+        my Ph.D. in Mechanical Engineering from The University of Hong Kong
+        and my B.Eng. in Mechatronic Engineering from Zhejiang University.
+      </p>
+
+      <p>
+        I develop printing methods that tune material properties through
+        processing. My work includes printing bottlebrush block
+        copolymers with programmable structural color and printing
+        stimuli-responsive bilayer microactuators. I use flow and
+        evaporation simulations to link printing conditions to the
+        resulting structure, and I have built automated platforms for
+        in situ characterization.
+      </p>
+    </section>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Selected Publications</h2>
+
+      <article class="publication">
+        <p class="authors">
+          <strong>X. Huan</strong><sup>†</sup>, J. Kim<sup>†</sup>, Y. Park,
+          S. Hu, J. Yang, N. Huang, F. Chen, Y. Liu, S. Cao, Z. Wang,
+          H. C. Shum, B. P. Chan, D. Shin, and J. T. Kim<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <span class="paper-title">Programming Actuation in 3D-Printed
+          Micro-Architectures via Interfacial Adhesion Control.</span>
+          <span class="publication-year">(Accepted)</span>
+        </p>
+        <p class="venue">Advanced Materials Technologies</p>
+      </article>
+
+      <article class="publication">
+        <p class="authors">
+          Y. Shim<sup>†</sup>, <strong>X. Huan</strong><sup>†*</sup>,
+          and Y. Diao<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <span class="paper-title">Recent Advances in Printing Technologies
+          for Conjugated Polymer-Based Electronic Devices.</span>
+          <span class="publication-year">(2026)</span>
+        </p>
+        <p class="venue">Chinese Journal of Chemical Engineering 97, 143–157</p>
+      </article>
+
+      <article class="publication">
+        <p class="authors">
+          <strong>X. Huan</strong>, A. Lomas, and Y. Diao<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <span class="paper-title">Recent Progress in Printable Structural
+          Colors.</span>
+          <span class="publication-year">(2025)</span>
+        </p>
+        <p class="venue">
+          MRS Communications 15, 661–673
+          <span class="highlight">· Selected as Cover</span>
+        </p>
+      </article>
+
+      <article class="publication">
+        <p class="authors">
+          <strong>X. Huan</strong>, S. Lee, H. Lee, Z. Xu, J. Yang, M. Chen,
+          Y. Liu, and J. T. Kim<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <span class="paper-title">One-Step, Continuous Three-Dimensional
+          Printing of Multi-Stimuli-Responsive Bilayer Microactuators via a
+          Double-Barreled Theta Pipette.</span>
+          <span class="publication-year">(2021)</span>
+        </p>
+        <p class="venue">ACS Applied Materials &amp; Interfaces 13, 43396–43403</p>
+      </article>
+
+      <article class="publication">
+        <p class="authors">
+          N. Kim<sup>†</sup>, <strong>X. Huan</strong><sup>†</sup>, U. Yang,
+          J. T. Kim<sup>*</sup>, and J. H. Je<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <span class="paper-title">Vapor Mapping in a Microscopic Space with
+          a Scanning Nanoprobe Interferometer.</span>
+          <span class="publication-year">(2021)</span>
+        </p>
+        <p class="venue">The Journal of Physical Chemistry C 125, 24137–24144</p>
+      </article>
+
+      <p class="note">
+        <sup>†</sup> Equal contribution. <sup>*</sup> Corresponding author.
+      </p>
+    </section>
+
+
+    <footer>© 2026 Xiao Huan</footer>
+  </main>
+</body>
+</html>
