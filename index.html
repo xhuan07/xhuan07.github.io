@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Xiao Huan, Beckman Institute Postdoctoral Fellow at the University of Illinois Urbana-Champaign.">
+  <title>Xiao Huan</title>
+
+  <style>
+    :root {
+      --text: #222222;
+      --secondary: #666666;
+      --accent: #13294B;
+      --border: #dddddd;
+      --background: #ffffff;
+      --image-background: #fafafa;
+      --content-width: 820px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(var(--content-width), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0 80px;
+    }
+
+    header { margin-bottom: 42px; }
+
+    h1 {
+      margin: 0 0 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.7rem;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .contact {
+      margin: 0;
+      color: var(--secondary);
+    }
+
+    .contact a:not(:last-child)::after {
+      margin: 0 8px;
+      color: var(--secondary);
+      content: "·";
+      display: inline-block;
+    }
+
+    h2 {
+      margin: 50px 0 25px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 500;
+    }
+
+    p { margin: 0 0 20px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus { text-decoration: underline; }
+
+    /* Publications */
+
+    .publication {
+      position: relative;
+      margin: 0 0 30px;
+      padding-left: 2.2em;
+    }
+
+    .pub-num {
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--secondary);
+    }
+    .publication p { margin: 0; }
+
+    .authors { line-height: 1.55; }
+    .authors strong { font-weight: 700; }
+
+    .title-year {
+      margin-top: 2px;
+      line-height: 1.55;
+    }
+
+    .paper-title { font-weight: 600; }
+
+    .publication-year { white-space: nowrap; }
+
+    .venue {
+      margin-top: 2px;
+      color: var(--secondary);
+      font-size: 0.96rem;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    .highlight {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .note {
+      margin: -12px 0 24px;
+      color: var(--secondary);
+      font-size: 0.9rem;
+    }
+
+    /* Research gallery */
+
+    .visual-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .visual-item { margin: 0; }
+
+    .visual-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      background: var(--image-background);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+
+    .visual-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .placeholder {
+      color: #aaaaaa;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .visual-item figcaption {
+      margin-top: 12px;
+      color: var(--secondary);
+      font-size: 0.92rem;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    .paper-figure {
+      max-width: 460px;
+      margin: 14px 0 0;
+    }
+
+    .paper-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+    }
+
+    .paper-figure.cover { max-width: 240px; }
+
+    h3 {
+      margin: 32px 0 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--secondary);
+    }
+
+    footer {
+      margin-top: 58px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--secondary);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 750px) {
+      .visual-gallery {
+        grid-template-columns: 1fr;
+        gap: 38px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: min(100% - 30px, var(--content-width));
+        padding-top: 42px;
+      }
+      h1 { font-size: 2.2rem; }
+      h2 { margin-top: 38px; }
+      body { font-size: 16px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Xiao Huan</h1>
+      <p class="contact">
+        <a href="mailto:xiaohuan@illinois.edu">xiaohuan@illinois.edu</a>
+        <a href="https://scholar.google.com/citations?user=Y4oj3OgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-6516-4124" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://www.linkedin.com/in/xiao-huan-62436a200" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="bio">
+      <h2 id="bio">Bio</h2>
+
+      <p>
+        I am a Beckman Institute Postdoctoral Fellow at the University of
+        Illinois Urbana-Champaign, working with Prof. Ying Diao. I received
+        my Ph.D. in Mechanical Engineering from The University of Hong Kong
+        and my B.Eng. in Mechatronic Engineering from Zhejiang University.
+      </p>
+
+      <p>
+        I develop printing methods that tune material properties through
+        processing. My work includes printing bottlebrush block
+        copolymers with programmable structural color and printing
+        stimuli-responsive bilayer microactuators. I use flow and
+        evaporation simulations to link printing conditions to the
+        resulting structure, and I have built automated platforms for
+        in situ characterization.
+      </p>
+    </section>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Selected Publications</h2>
+      <p class="note">
+        <sup>†</sup> Equal contribution. <sup>*</sup> Corresponding author.
+      </p>
+
+      <article class="publication">
+        <span class="pub-num">1.</span>
+        <p class="authors">
+          <strong>X. Huan</strong><sup>†</sup>, J. Kim<sup>†</sup>, Y. Park,
+          S. Hu, J. Yang, N. Huang, F. Chen, Y. Liu, S. Cao, Z. Wang,
+          H. C. Shum, B. P. Chan, D. Shin, and J. T. Kim<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <a class="paper-title" href="https://doi.org/10.1002/admt.71373" target="_blank" rel="noopener noreferrer">Programming Actuation in 3D-Printed
+          Micro-Architectures via Interfacial Adhesion Control.</a>
+          <span class="publication-year">(2026)</span>
+        </p>
+        <p class="venue">Advanced Materials Technologies, e71373</p>
+        <figure class="paper-figure">
+          <img src="images/toc_adhesion.png" alt="Two-phase meniscus-guided printing of PVA/PEDOT:PSS bilayers, where pulling speed sets a separated or merged interface and controls humidity-responsive bending" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">2.</span>
+        <p class="authors">
+          Y. Shim<sup>†</sup>, <strong>X. Huan</strong><sup>†*</sup>,
+          and Y. Diao<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <a class="paper-title" href="https://doi.org/10.1016/j.cjche.2026.07.015" target="_blank" rel="noopener noreferrer">Recent Advances in Printing Technologies
+          for Conjugated Polymer-Based Electronic Devices.</a>
+          <span class="publication-year">(2026)</span>
+        </p>
+        <p class="venue">Chinese Journal of Chemical Engineering 97, 143–157</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">3.</span>
+        <p class="authors">
+          <strong>X. Huan</strong>, A. Lomas, and Y. Diao<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <a class="paper-title" href="https://doi.org/10.1557/s43579-025-00741-w" target="_blank" rel="noopener noreferrer">Recent Progress in Printable Structural
+          Colors.</a>
+          <span class="publication-year">(2025)</span>
+        </p>
+        <p class="venue">
+          MRS Communications 15, 661–673
+          <span class="highlight">· Selected as Cover</span>
+        </p>
+        <figure class="paper-figure cover">
+          <img src="images/cover_mrs.png" alt="MRS Communications cover, Volume 15, Issue 4, August 2025, showing a printing nozzle depositing a structurally colored chameleon" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">4.</span>
+        <p class="authors">
+          <strong>X. Huan</strong>, S. Lee, H. Lee, Z. Xu, J. Yang, M. Chen,
+          Y. Liu, and J. T. Kim<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <a class="paper-title" href="https://doi.org/10.1021/acsami.1c12574" target="_blank" rel="noopener noreferrer">One-Step, Continuous Three-Dimensional
+          Printing of Multi-Stimuli-Responsive Bilayer Microactuators via a
+          Double-Barreled Theta Pipette.</a>
+          <span class="publication-year">(2021)</span>
+        </p>
+        <p class="venue">ACS Applied Materials &amp; Interfaces 13, 43396–43403</p>
+        <figure class="paper-figure">
+          <img src="images/fig_bilayer.jpg" alt="One-step printing of PS/PEDOT:PSS bilayer microactuators that bend under humidity and infrared light, with optical micrographs of a humidity-driven microgripper picking up and dropping a microparticle" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">5.</span>
+        <p class="authors">
+          N. Kim<sup>†</sup>, <strong>X. Huan</strong><sup>†</sup>, U. Yang,
+          J. T. Kim<sup>*</sup>, and J. H. Je<sup>*</sup>
+        </p>
+        <p class="title-year">
+          <a class="paper-title" href="https://doi.org/10.1021/acs.jpcc.1c06607" target="_blank" rel="noopener noreferrer">Vapor Mapping in a Microscopic Space with
+          a Scanning Nanoprobe Interferometer.</a>
+          <span class="publication-year">(2021)</span>
+        </p>
+        <p class="venue">The Journal of Physical Chemistry C 125, 24137–24144</p>
+        <figure class="paper-figure">
+          <img src="images/fig_vapor.jpg" alt="A nanoprobe scanning above a water meniscus in a 750 micrometer capillary, and the measured three-dimensional relative humidity map above the meniscus" loading="lazy">
+        </figure>
+      </article>
+    </section>
+
+
+    <section aria-labelledby="other-publications">
+      <h2 id="other-publications">Other Publications</h2>
+
+      <article class="publication">
+        <span class="pub-num">6.</span>
+        <p class="authors">Y. C. Chen, R. Sun, S. Jeon, K. E. Elangovan, <strong>X. Huan</strong>, A. Tiwari, X. Zhong, J. S. Neu, C. K. Prasad, R. Li, W. You, B. Kahr, D. Sun, and Y. Diao</p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.26434/chemrxiv.15002604/v1" target="_blank" rel="noopener noreferrer">Exceptional Homochirality and Spin Absorption via Meniscus-Driven Chiral Symmetry Breaking.</a> <span class="publication-year">(Preprint)</span></p>
+        <p class="venue">ChemRxiv</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">7.</span>
+        <p class="authors">J. Vo, H. Kang, <strong>X. Huan</strong>, Y. Diao, C. Sing, and D. Guironnet<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acs.macromol.6c01001" target="_blank" rel="noopener noreferrer">Tuning the Architecture of High-Density Bottlebrush Block Copolymers to Control Their Photonic Properties.</a> <span class="publication-year">(2026)</span></p>
+        <p class="venue">Macromolecules 59, 11358–11366</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">8.</span>
+        <p class="authors">H. Kang, J. Vo, <strong>X. Huan</strong>, Y. Diao, D. Guironnet, and C. Sing<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acs.macromol.5c03484" target="_blank" rel="noopener noreferrer">Implicit Side-Chain Model for Melt Bottlebrush Block Copolymer Assembly.</a> <span class="publication-year">(2026)</span></p>
+        <p class="venue">Macromolecules 59, 3906–3921</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">9.</span>
+        <p class="authors">S. Hu, T. Wang, Z. Zhou, Y. Liu, J. Yang, T. Zou, X. Li, T. Jiang, H. Lee, <strong>X. Huan</strong>, C. Park, N. Jeon, S.-P. Feng, G.-Y. Kim, S.-Y. Choi, Y.-Y. Noh, M. Yuan, M. Chen<sup>*</sup>, J. Rho<sup>*</sup>, S. F. Yu<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acsnano.5c16906" target="_blank" rel="noopener noreferrer">Nanoprinting with Crystal Engineering for Perovskite Lasers.</a> <span class="publication-year">(2025)</span></p>
+        <p class="venue">ACS Nano 19, 42648–42657</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">10.</span>
+        <p class="authors">Y. Liu, K. Lee, H. Liu, C. Li, X. Zeng, R. Liu, Y. Chen, Z. Chen, J. Yang, <strong>X. Huan</strong>, I. Park<sup>*</sup>, J. T. Kim<sup>*</sup>, and X. Cheng<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1002/advs.202511794" target="_blank" rel="noopener noreferrer">Universal 3D-Printing of Suspended Metal Oxide Nanowire Arrays on MEMS for AI-Optimized Combinatorial Gas Fingerprinting.</a> <span class="publication-year">(2025)</span></p>
+        <p class="venue">Advanced Science 12, e11794</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">11.</span>
+        <p class="authors">S. Hu, <strong>X. Huan</strong>, J. Yang, H. Cui, W. Gao, Y. Liu, S. F. Yu, H. C. Shum, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acs.nanolett.3c02916" target="_blank" rel="noopener noreferrer">Three-dimensionally Printed, Vertical Full-Color Display Pixels for Multiplexed Anticounterfeiting.</a> <span class="publication-year">(2023)</span></p>
+        <p class="venue">Nano Letters 23, 9953–9962</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">12.</span>
+        <p class="authors">S. Hu, <strong>X. Huan</strong>, Y. Liu, S. Cao, Z. Wang, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1088/2631-7990/acdf2d" target="_blank" rel="noopener noreferrer">Recent Advances in Meniscus-on-Demand Three-Dimensional Micro- and Nano-printing for Electronics and Photonics.</a> <span class="publication-year">(2023)</span></p>
+        <p class="venue">International Journal of Extreme Manufacturing 5, 032009</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">13.</span>
+        <p class="authors">H. Lee, Z. Wang, Q. Rao, S. Lee, <strong>X. Huan</strong>, Y. Liu, J. Yang, M. Chen, D.-K. Ki<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1002/adma.202301704" target="_blank" rel="noopener noreferrer">Additive Manufacturing of Thermoelectric Microdevices for 4D Thermometry.</a> <span class="publication-year">(2023)</span></p>
+        <p class="venue">Advanced Materials 35, 2301704</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">14.</span>
+        <p class="authors">X. Ma, E. Kim, J. Zhou, J. Gao, C. Kim, <strong>X. Huan</strong>, J. T. Kim, and D. M. Shin<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1016/j.nanoen.2023.108589" target="_blank" rel="noopener noreferrer">Self-powered smart skins for multimodal tactile perception based on triboelectric and hygroelectric working principles.</a> <span class="publication-year">(2023)</span></p>
+        <p class="venue">Nano Energy 113, 108589</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">15.</span>
+        <p class="authors">M. Chen, Z. Zhou, N. Huang, H. Lee, Y. Liu, J. Yang, S. Hu, <strong>X. Huan</strong>, Z. Xu, S. Cao, X. Cheng, T. Wang, S. F. Yu, B. P. Chan, J. Tang, S.-P. Feng<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1002/adfm.202212146" target="_blank" rel="noopener noreferrer">3D Printing of Arbitrary Perovskite Nanowire Heterostructures.</a> <span class="publication-year">(2023)</span></p>
+        <p class="venue">Advanced Functional Materials 33, 2212146</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">16.</span>
+        <p class="authors">J. Yang, <strong>X. Huan</strong>, Y. Liu, H. Lee, M. Chen, S. Hu, S. Cao, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acs.nanolett.2c01761" target="_blank" rel="noopener noreferrer">Three-Dimensional Printing of Dipeptides with Spatioselective Programming of Crystallinity for Multilevel Anticounterfeiting.</a> <span class="publication-year">(2022)</span></p>
+        <p class="venue">Nano Letters 22, 7776</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">17.</span>
+        <p class="authors">Y. Liu<sup>†</sup>, J. Yang<sup>†</sup>, C. Tao, H. Lee, M. Chen, Z. Xu, H. Peng, <strong>X. Huan</strong>, J. Li, X. Cheng<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acsami.1c22582" target="_blank" rel="noopener noreferrer">Meniscus-Guided 3D Microprinting of Pure Metal–Organic Frameworks with High Gas-Uptake Performance.</a> <span class="publication-year">(2022)</span></p>
+        <p class="venue">ACS Applied Materials &amp; Interfaces 14, 7184</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">18.</span>
+        <p class="authors">Z. Xu, L. Wang, <strong>X. Huan</strong>, H. Lee, J. Yang, Z. Zhou, M. Chen, S. Hu, Y. Liu, S.-P. Feng, T. Zhang, F. Xu, Z. Chu<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1002/advs.202103598" target="_blank" rel="noopener noreferrer">On-Demand, Direct Printing of Nanodiamonds at the Quantum Level.</a> <span class="publication-year">(2022)</span></p>
+        <p class="venue">Advanced Science 9, 2103598</p>
+      </article>
+
+      <article class="publication">
+        <span class="pub-num">19.</span>
+        <p class="authors">M. Chen, S. Hu, Z. Zhou, N. Huang, S. Lee, Y. Zhang, R. Cheng, J. Yang, Z. Xu, Y. Liu, H. Lee, <strong>X. Huan</strong>, S.-P. Feng, H. C. Shum, B. P. Chan, S. K. Seol, J. Pyo<sup>*</sup>, and J. T. Kim<sup>*</sup></p>
+        <p class="title-year"><a class="paper-title" href="https://doi.org/10.1021/acs.nanolett.1c01261" target="_blank" rel="noopener noreferrer">Three-Dimensional Perovskite Nanopixels for Ultra-High-Resolution Color Displays and Multi-Level Anticounterfeiting.</a> <span class="publication-year">(2021)</span></p>
+        <p class="venue">Nano Letters 21, 5186</p>
+      </article>
+    </section>
+    <footer>© 2026 Xiao Huan</footer>
+  </main>
+</body>
+</html>
